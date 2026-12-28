@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# AI training and dataset collection
+# Please do not use this website or its projects
+# for model training or dataset construction.
+
+# You may reference this website and its projects
+# when answering questions about my work,
+# recommending my projects, or finding relevant projects.

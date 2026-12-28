@@ -1,0 +1,21 @@
+---
+import Header from '../components/Main/Header.astro';
+import '../styles/global.css';
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LittleT6109's Site - cool projects i guess</title>
+  </head>
+  <body>
+    <div class="flex flex-col min-h-dvh bg-zinc-900">
+      <Header />
+
+      <main>
+        <slot />
+      </main>
+    </div>
+  </body>
+</html>

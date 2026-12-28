@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Ubuntu';
+  src: url('/Ubuntu-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    @apply text-neutral-200;
+    font-family: 'Ubuntu', sans-serif;
+  }
+
+  a {
+    @apply text-green-600 underline;
+  }
+}
+
+.site-header a {
+  @apply text-inherit no-underline;
+}
+
+.hero-background {
+  background-image:
+    linear-gradient(to bottom, transparent 0%, #18181b 100%),
+    radial-gradient(
+      ellipse at top,
+      rgba(255, 255, 255, 0.75) 0%,
+      rgba(255, 255, 255, 0.3) 45%,
+      transparent 75%
+    );
+}

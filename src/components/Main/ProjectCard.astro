@@ -1,0 +1,41 @@
+---
+interface Props {
+  image: string;
+  title: string;
+  description: string;
+  reverse?: boolean;
+  href?: string;
+}
+
+const { image, title, description, reverse = false, href } = Astro.props;
+
+const cardClass = `flex w-[80%] flex-row items-start gap-6 rounded-3xl bg-neutral-100 p-20 text-black shadow-xl ${
+  reverse ? 'flex-row-reverse' : ''
+}`;
+---
+
+{href ? (
+  <a href={href} class={`${cardClass} text-black no-underline`}>
+    <img
+      src={image}
+      alt={title}
+      class="size-26 shrink-0 rounded-lg object-cover"
+    />
+    <div class="flex min-w-0 flex-col gap-4">
+      <h2 class="text-2xl font-bold">{title}</h2>
+      <p>{description}</p>
+    </div>
+  </a>
+) : (
+  <article class={cardClass}>
+    <img
+      src={image}
+      alt={title}
+      class="size-26 shrink-0 rounded-lg object-cover"
+    />
+    <div class="flex min-w-0 flex-col gap-4">
+      <h2 class="text-2xl font-bold">{title}</h2>
+      <p>{description}</p>
+    </div>
+  </article>
+)}
