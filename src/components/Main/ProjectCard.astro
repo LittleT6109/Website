@@ -9,8 +9,8 @@ interface Props {
 
 const { image, title, description, reverse = false, href } = Astro.props;
 
-const cardClass = `flex w-[80%] flex-row items-start gap-6 rounded-3xl bg-neutral-100 p-20 text-black shadow-xl ${
-  reverse ? 'flex-row-reverse' : ''
+const cardClass = `flex w-full flex-col items-center gap-6 rounded-3xl bg-neutral-100 p-8 text-center text-black shadow-xl md:w-[80%] md:items-start md:p-20 md:text-left ${
+  reverse ? 'md:flex-row-reverse' : 'md:flex-row'
 }`;
 ---
 
