@@ -18,4 +18,4 @@ Lint and format before commiting!
 
 Todo:
 
-[ ] Update images after getting new PFP
+- [ ] Update images after getting new PFP
